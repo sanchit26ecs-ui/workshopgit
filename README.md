@@ -1,37 +1,26 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Pillai%20College%20of%20Engineering-2030-8B0000?style=for-the-badge" alt="College" />
-  <img src="https://img.shields.io/badge/Panvel-India-8B0000?style=for-the-badge" alt="Location" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:D00000&height=220&section=header&text=Sanchit&fontSize=55&fontColor=ffffff&desc=Curious%20today%2C%20better%20tomorrow&descAlignY=55&descSize=18" width="100%" alt="Sanchit" />
 </p>
 
-🪐 About Me
+<p align="center">
+  <img src="https://img.shields.io/badge/Pillai%20College%20of%20Engineering-1st%20Year%20B.Tech%20ECS-D00000?style=for-the-badge&labelColor=000000" alt="College" />
+  <img src="https://img.shields.io/badge/New%20Panvel-India-D00000?style=for-the-badge&labelColor=000000" alt="Location" />
+</p>
 
-🎓 I'm a 2030 student at Pillai College of Engineering
-🧠 Right now I'm deep in Python, building small scripts
-🛠️ I like building game development, open source, AI/ML
-Open to: internships and collaboration
+<p align="center">
+  <a href="mailto:sanchit26ecs@student.pillai.edu.in"><img src="https://img.shields.io/badge/Email-D00000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-🧰 Tech Stack
+## 🪐 About Me
 
-Languages
-<img src="https://img.shields.io/badge/Python-8B0000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/C%2B%2B-8B0000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+- 🎓 I'm a 1st-year B.Tech ECS student at Pillai College of Engineering
+- 🧠 Right now I'm focusing on Python
+- ⚙️ I'm interested in electronics, IoT and embedded systems
+- 🤝 Open to internships and collaboration
 
-Tools
-<img src="https://img.shields.io/badge/GitHub-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+## 🧰 Tech Stack
 
-🤖 Where I'm At
+**Languages**
 
-| Area | Level | Details |
-| --- | --- | --- |
-| Python | Learning | Building small scripts |
-
-📜 Certifications
-
-Skill Enhancement Day — Pillai University & Spark Racing Team PCE (26 September 2026)
-
-🎯 Current Focus
-
-learning:
-- Python
-building:
-- small scripts
+![C](https://img.shields.io/badge/C-D00000?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-D00000?style=for-the-badge&logo=cplusplus
